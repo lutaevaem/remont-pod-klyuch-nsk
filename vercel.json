@@ -1,1 +1,4 @@
-{}
+{
+  "buildCommand": "npm install --prefix /tmp/portfolio-deps --no-audit --no-fund sharp@0.34.5 && NODE_PATH=/tmp/portfolio-deps/node_modules node tools/portfolio.cjs",
+  "outputDirectory": "."
+}
